@@ -14,7 +14,6 @@ screenshots:
   - src: ./screenshots/5.png
     caption: Englische Version der Seite mit Image-Slider (Mobile)
 url: https://kaeswurm.de
-github: https://github.com/eppic/kaeswurm-astro
 tech:
   - Astro
   - HTML / CSS
