@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "social-blocker@eppic.github.io": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://eppic.github.io/social-blocker/social-blocker-1.0.0.xpi",
+          "update_hash": "sha256:b147dd0dba31aabdfd6e7e58e993594e83e47145e0710ef1b7a94c7691b8993d"
+        }
+      ]
+    }
+  }
+}

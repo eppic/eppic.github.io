@@ -16,6 +16,8 @@ const projects = [...Astro.props.projects].sort(
 	(a, b) => priorityOf(a) - priorityOf(b) || b.data.date.getTime() - a.data.date.getTime(),
 );
 
+const mainCount = projects.filter((p) => !p.data.other).length;
+
 const sortButtons = [
 	{ mode: 'featured', label: t('list.sortFeatured') },
 	{ mode: 'newest', label: t('list.sortNewest') },
@@ -26,7 +28,9 @@ const sortButtons = [
 <section aria-labelledby="projects-heading">
 	<div class="mb-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-3" data-animate data-animate-delay="0.15">
 		<h2 id="projects-heading" class="text-xs font-semibold tracking-widest whitespace-nowrap text-muted uppercase">
-			{t('list.heading')} <span class="tabular-nums">({projects.length})</span>
+			{t('list.heading')}
+			<span class="tabular-nums" data-count-main>({mainCount})</span>
+			<span class="tabular-nums" data-count-all>({projects.length})</span>
 		</h2>
 		<div
 			class="inline-flex rounded-full border border-border bg-surface p-1 text-sm"
@@ -57,6 +61,7 @@ const sortButtons = [
 						data-title={project.data.title}
 						data-date={project.data.date.getTime()}
 						data-priority={priorityOf(project)}
+						data-other-project={project.data.other ? '' : undefined}
 						data-animate
 						data-animate-delay={String(0.2 + i * 0.06)}
 					>

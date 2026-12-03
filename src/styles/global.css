@@ -60,6 +60,13 @@
 	}
 }
 
+/* „Andere Projekte“ nur zeigen, wenn der Schalter im Footer an ist (Klasse auf <html>). */
+html:not(.show-other) [data-other-project],
+html:not(.show-other) [data-count-all],
+html.show-other [data-count-main] {
+	display: none;
+}
+
 @keyframes reveal-fallback {
 	to {
 		opacity: 1;

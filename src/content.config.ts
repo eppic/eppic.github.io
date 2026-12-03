@@ -24,6 +24,10 @@ const projects = defineCollection({
 				.array(z.object({ name: z.string(), github: z.url().optional() }))
 				.optional(),
 			role: z.string().optional(),
+			// „Andere Projekte“: auf der Startseite erst sichtbar, wenn der Schalter im Footer an ist.
+			other: z.boolean().optional(),
+			// Zeigt bei den Technologien ein „AI-generiert“-Badge an.
+			aiGenerated: z.boolean().optional(),
 		}),
 });
 

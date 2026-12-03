@@ -4,6 +4,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
 import GithubIcon from '../../components/GithubIcon.astro';
+import AiBadge from '../../components/AiBadge.astro';
 import { href, useTranslations } from '../../i18n/ui';
 
 export const getStaticPaths = (async () => {
@@ -17,7 +18,7 @@ interface Props {
 
 const t = useTranslations();
 const { project } = Astro.props;
-const { title, summary, logo, screenshots, url, github, tech, date, collaborators, role } =
+const { title, summary, logo, screenshots, url, github, tech, date, collaborators, role, aiGenerated } =
 	project.data;
 const { Content } = await render(project);
 const hasTeam = !!collaborators?.length;
@@ -105,6 +106,11 @@ const sectionHeading = 'mb-3 text-xs font-semibold tracking-widest text-muted up
 					{tech.map((item) => (
 						<li class="rounded-full bg-accent/40 px-3 py-1 text-sm dark:bg-accent/10">{item}</li>
 					))}
+					{aiGenerated && (
+						<li class="flex">
+							<AiBadge />
+						</li>
+					)}
 				</ul>
 			</section>
 

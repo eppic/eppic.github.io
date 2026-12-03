@@ -21,9 +21,12 @@ export const ui = {
 		'project.screenshots': 'Screenshots',
 		'project.back': 'Zurück zur Übersicht',
 		'project.me': 'Nico W.',
+		'project.ai': 'AI-generiert',
+		'project.aiHint': 'Dieses Projekt wurde mit AI generiert.',
 		'footer.contact': 'Kontakt',
 		'footer.github': 'GitHub',
 		'footer.rights': 'Nico W.',
+		'footer.otherProjects': 'Andere Projekte anzeigen',
 	},
 } as const;
 

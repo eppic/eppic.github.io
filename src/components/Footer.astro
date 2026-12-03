@@ -28,6 +28,53 @@ const email = 'nclt@mailbox.org';
 				eppic
 			</a>
 			<span>© {year} {t('footer.rights')}</span>
+			<button
+				type="button"
+				role="switch"
+				aria-checked="false"
+				aria-label={t('footer.otherProjects')}
+				title={t('footer.otherProjects')}
+				data-other-toggle
+				class="group inline-flex cursor-pointer items-center gap-1 opacity-30 transition-opacity hover:opacity-80 focus-visible:opacity-100"
+			>
+				<span class="relative h-2.5 w-4 rounded-full bg-border transition-colors group-aria-checked:bg-accent-strong">
+					<span
+						class="absolute top-0.5 left-0.5 size-1.5 rounded-full bg-muted transition-transform group-aria-checked:translate-x-1.5 group-aria-checked:bg-white"
+					></span>
+				</span>
+				<svg viewBox="0 0 24 24" class="size-2.5" aria-hidden="true">
+					<path
+						d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5-4.9-4.6 6.6-.8z"
+						fill="#fff"
+						stroke="currentColor"
+						stroke-opacity="0.35"
+						stroke-width="1.5"
+						stroke-linejoin="round"></path>
+				</svg>
+			</button>
 		</div>
 	</div>
 </footer>
+
+<script>
+	// Schalter für „andere Projekte“: Zustand liegt als Klasse auf <html>. Er wird nicht gespeichert,
+	// ist also bei jedem Laden aus und bleibt nur beim Navigieren innerhalb der Seite erhalten.
+	let showOther = false;
+
+	const applyShowOther = () => document.documentElement.classList.toggle('show-other', showOther);
+
+	function initOtherToggle() {
+		const toggle = document.querySelector<HTMLButtonElement>('[data-other-toggle]');
+		if (!toggle) return;
+		toggle.setAttribute('aria-checked', String(showOther));
+		toggle.addEventListener('click', () => {
+			showOther = !showOther;
+			applyShowOther();
+			toggle.setAttribute('aria-checked', String(showOther));
+		});
+	}
+
+	// View Transitions ersetzen die Klassen auf <html>, daher nach jedem Seitenwechsel neu setzen.
+	document.addEventListener('astro:after-swap', applyShowOther);
+	document.addEventListener('astro:page-load', initOtherToggle);
+</script>
