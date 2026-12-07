@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "controls-plus@eppic.github.io": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://eppic.github.io/controls-plus/controls-plus-0.1.0.xpi",
+          "update_hash": "sha256:45d32e7e5f7f6897f3c939f066f133ed85a2cd42ead42604958ebfbaf94a1989"
+        }
+      ]
+    }
+  }
+}

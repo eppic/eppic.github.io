@@ -3,6 +3,7 @@ title: Controls Plus for YouTube
 summary: Firefox-Erweiterung, die den YouTube-Player um Geschwindigkeit per Mausrad, Standardgeschwindigkeit und frei belegbare Tastenkürzel ergänzt.
 logo: ./logo.svg
 url: https://eppic.github.io/controls-plus/
+github: https://github.com/eppic/controls-plus
 other: true
 aiGenerated: true
 tech:
