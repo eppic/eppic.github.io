@@ -31,4 +31,4 @@ Orignal habe ich die Seite vollständig in **Next.js** umgesetzt, allerdings ste
 
 Ich entschied mich für Astro, da es besser geeignet für unseren Fall ist, und brachte es mir mit der Hilfe der offiziellen Dokumentation und Chatbots selbst bei. Die Seite habe ich dann (bis auf einzelne Teile wie den Live-Ticker) komplett neu geschrieben, da die originale Codebase des Next.js Projekts meiner Meinung nach wegen unaufgeräumten Code und zu großen Framework-Unterschieden nicht mehr zu gebrauchen war. 
 
--> Zum Stand vom *18. Oktober 2026* konzeptionieren wir zusammen mit Astrid einen richtigen Shop, einen Kalender für Termine, ein Anmeldeformular für Trainer und einem simplen Blogpost-System. 
+Seit Dezember 2026 gibt es einen richtigen Shop, einen Kalender für zukünftige Termine und ein Anmeldeformular für auzubildende Trainer. In Zukunft folgt ein noch ein Blog-System mit eigenen Beiträgen und Tanzschrittanweisungen.
