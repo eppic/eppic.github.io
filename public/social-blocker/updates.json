@@ -11,6 +11,11 @@
           "version": "1.1.0",
           "update_link": "https://eppic.github.io/social-blocker/social-blocker-1.1.0.xpi",
           "update_hash": "sha256:f131e9b87f7693c201eaedc2bffe652320bf70582b8c9beb1a2c78f8f54202f0"
+        },
+        {
+          "version": "1.2.0",
+          "update_link": "https://eppic.github.io/social-blocker/social-blocker-1.2.0.xpi",
+          "update_hash": "sha256:45a0f0b976c896e56192a159faef7dda63723666bc948599bfcf73b6c22c1ac7"
         }
       ]
     }
