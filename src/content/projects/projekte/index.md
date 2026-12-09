@@ -1,6 +1,6 @@
 ---
-title: Portfolio
-summary: Diese Seite hier – mein Portfolio, gebaut mit Astro, Tailwind CSS und Motion.
+title: Projekte
+summary: Diese Seite hier – meine Projekte, gebaut mit Astro, Tailwind CSS und Motion.
 logo: ./logo.svg
 screenshots:
   - src: ./screenshots/1.png
@@ -23,7 +23,7 @@ tech:
 date: 2026-10-15
 ---
 
-Dieses **Portfolio** selbst. Gebaut mit **Astro** als rein statische Seite und automatisch über **GitHub Actions** auf **GitHub Pages** veröffentlicht.
+Die Seite **Projekte** selbst. Gebaut mit **Astro** als rein statische Seite und automatisch über **GitHub Actions** auf **GitHub Pages** veröffentlicht.
 
 ## Funktionen
 

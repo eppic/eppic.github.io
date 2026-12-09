@@ -2,10 +2,10 @@
 // einfach als weiterer Schlüssel ergänzt werden kann.
 export const ui = {
 	de: {
-		'site.title': 'Portfolio',
+		'site.title': 'Projekte',
 		'site.byline': 'von Nico W.',
 		'site.profileAlt': 'Profilbild von Nico W.',
-		'site.description': 'Portfolio von Nico W. – Projekte als Web Developer.',
+		'site.description': 'Projekte von Nico W. als Web Developer.',
 		'list.heading': 'Projekte',
 		'list.sortLabel': 'Sortieren',
 		'list.sortFeatured': 'Empfohlen',
