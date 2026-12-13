@@ -1,21 +1,25 @@
 ---
-import GithubIcon from './GithubIcon.astro';
-import { useTranslations } from '../i18n/ui';
+import GithubIcon from "./GithubIcon.astro";
+import { useTranslations } from "../i18n/ui";
 
 const t = useTranslations();
 const year = new Date().getFullYear();
 
-// TODO: eigene Kontaktdaten eintragen
-const email = 'nclt@mailbox.org';
+const email = "eppic@mailbox.org";
 ---
 
 <footer class="mt-24 border-t border-border py-10 text-sm text-muted">
 	<div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
 		<div>
 			<h2 class="mb-2 text-xs font-semibold tracking-widest text-fg uppercase">
-				{t('footer.contact')}
+				{t("footer.contact")}
 			</h2>
-			<a href={`mailto:${email}`} class="transition-colors hover:text-accent-strong">{email}</a>
+			<a
+				href={`mailto:${email}`}
+				class="transition-colors hover:text-accent-strong"
+			>
+				{email}
+			</a>
 		</div>
 		<div class="flex items-center gap-5">
 			<a
@@ -27,20 +31,20 @@ const email = 'nclt@mailbox.org';
 				<GithubIcon class="size-4" />
 				eppic
 			</a>
-			<span>© {year} {t('footer.rights')}</span>
+			<span>
+				© {year} {t("footer.rights")}
+			</span>
 			<button
 				type="button"
 				role="switch"
 				aria-checked="false"
-				aria-label={t('footer.otherProjects')}
-				title={t('footer.otherProjects')}
+				aria-label={t("footer.otherProjects")}
+				title={t("footer.otherProjects")}
 				data-other-toggle
 				class="group inline-flex cursor-pointer items-center gap-1 opacity-30 transition-opacity hover:opacity-80 focus-visible:opacity-100"
 			>
 				<span class="relative h-2.5 w-4 rounded-full bg-border transition-colors group-aria-checked:bg-accent-strong">
-					<span
-						class="absolute top-0.5 left-0.5 size-1.5 rounded-full bg-muted transition-transform group-aria-checked:translate-x-1.5 group-aria-checked:bg-white"
-					></span>
+					<span class="absolute top-0.5 left-0.5 size-1.5 rounded-full bg-muted transition-transform group-aria-checked:translate-x-1.5 group-aria-checked:bg-white"></span>
 				</span>
 				<svg viewBox="0 0 24 24" class="size-2.5" aria-hidden="true">
 					<path
@@ -49,7 +53,8 @@ const email = 'nclt@mailbox.org';
 						stroke="currentColor"
 						stroke-opacity="0.35"
 						stroke-width="1.5"
-						stroke-linejoin="round"></path>
+						stroke-linejoin="round"
+					></path>
 				</svg>
 			</button>
 		</div>
@@ -61,20 +66,23 @@ const email = 'nclt@mailbox.org';
 	// ist also bei jedem Laden aus und bleibt nur beim Navigieren innerhalb der Seite erhalten.
 	let showOther = false;
 
-	const applyShowOther = () => document.documentElement.classList.toggle('show-other', showOther);
+	const applyShowOther = () =>
+		document.documentElement.classList.toggle("show-other", showOther);
 
 	function initOtherToggle() {
-		const toggle = document.querySelector<HTMLButtonElement>('[data-other-toggle]');
+		const toggle = document.querySelector<HTMLButtonElement>(
+			"[data-other-toggle]",
+		);
 		if (!toggle) return;
-		toggle.setAttribute('aria-checked', String(showOther));
-		toggle.addEventListener('click', () => {
+		toggle.setAttribute("aria-checked", String(showOther));
+		toggle.addEventListener("click", () => {
 			showOther = !showOther;
 			applyShowOther();
-			toggle.setAttribute('aria-checked', String(showOther));
+			toggle.setAttribute("aria-checked", String(showOther));
 		});
 	}
 
 	// View Transitions ersetzen die Klassen auf <html>, daher nach jedem Seitenwechsel neu setzen.
-	document.addEventListener('astro:after-swap', applyShowOther);
-	document.addEventListener('astro:page-load', initOtherToggle);
+	document.addEventListener("astro:after-swap", applyShowOther);
+	document.addEventListener("astro:page-load", initOtherToggle);
 </script>
