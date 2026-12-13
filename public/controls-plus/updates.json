@@ -21,6 +21,11 @@
           "version": "0.3.1",
           "update_link": "https://eppic.github.io/controls-plus/controls-plus-0.3.1.xpi",
           "update_hash": "sha256:5d483b25ae487a92b14fba9fb9b2a095a3cbbca593fe5a0069fd79cd5a4235b8"
+        },
+        {
+          "version": "0.4.0",
+          "update_link": "https://eppic.github.io/controls-plus/controls-plus-0.4.0.xpi",
+          "update_hash": "sha256:93b8480a1e9acd8618d6258cb727c3d67b9ba7cde33523a82f755fb0bc2bb21b"
         }
       ]
     }
